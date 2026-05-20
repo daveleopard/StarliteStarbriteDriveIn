@@ -18,7 +18,28 @@ public class HomeController : Controller
         return View();
     }
 
-    public IActionResult Privacy()
+    // These simple actions return placeholder pages for the main site navigation.
+    public IActionResult NowPlaying()
+    {
+        return View();
+    }
+
+    public IActionResult SnackBar()
+    {
+        return View();
+    }
+
+    public IActionResult FirstVisit()
+    {
+        return View();
+    }
+
+    public IActionResult History()
+    {
+        return View();
+    }
+
+    public IActionResult Contact()
     {
         return View();
     }

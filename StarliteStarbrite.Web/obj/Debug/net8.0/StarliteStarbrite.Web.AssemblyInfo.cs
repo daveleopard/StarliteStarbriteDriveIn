@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StarliteStarbrite.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+001e704790a127afb8de79052a3300880eef7bc1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f75a5cf5e35ca232097c2672a6d93a08c4d08a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("StarliteStarbrite.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StarliteStarbrite.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,8 +1,52 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<section class="hero-section">
+    <img src="~/images/home/hero_background.png" class="hero-bg" alt="" aria-hidden="true" />
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+        <p class="eyebrow">Fictional retro movie nights under the stars</p>
+        <h1 class="display-4">Starlite Starbrite Drive-In</h1>
+        <p class="lead">Pull in for double features, glowing marquee nights, and easygoing movie memories from the comfort of your car.</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary hero-button" asp-controller="Home" asp-action="NowPlaying">Now Playing</a>
+            <a class="btn btn-outline-light hero-button" asp-controller="Home" asp-action="FirstVisit">Plan Your Visit</a>
+        </div>
+    </div>
+</section>
+
+<div class="marquee-divider" aria-label="Now showing">
+    <span class="marquee-lines"></span>
+    <span class="marquee-bulbs" aria-hidden="true"></span>
+    <span class="marquee-text">&#9733; &#9733; &#9733; NOW SHOWING &#9733; &#9733; &#9733;</span>
+    <span class="marquee-bulbs" aria-hidden="true"></span>
+    <span class="marquee-lines"></span>
 </div>
+
+<section class="home-feature-grid" aria-label="Homepage highlights">
+    <article class="feature-panel">
+        <img class="feature-image" src="~/images/home/now-playing-card.png" alt="" aria-hidden="true" />
+        <div class="feature-copy">
+            <h2>Now Playing</h2>
+            <p>Preview the current fictional double features and showtime details.</p>
+        </div>
+    </article>
+
+    <article class="feature-panel">
+        <img class="feature-image" src="~/images/home/snack-bar-card.png" alt="" aria-hidden="true" />
+        <div class="feature-copy">
+            <h2>Snack Bar</h2>
+            <p>Plan a movie-night menu with classic burgers, fries, sweets, and drinks.</p>
+        </div>
+    </article>
+
+    <article class="feature-panel">
+        <img class="feature-image" src="~/images/home/first-visit-card.png" alt="" aria-hidden="true" />
+        <div class="feature-copy">
+            <h2>First Visit</h2>
+            <p>Find simple tips for arriving, parking, tuning in, and enjoying the show.</p>
+        </div>
+    </article>
+</section>

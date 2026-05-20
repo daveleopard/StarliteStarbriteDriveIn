@@ -18,12 +18,32 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = F:\GitRepos\StarliteStarbriteDriveIn\StarliteStarbrite.Web
 build_property._RazorSourceGeneratorDebug = 
 
+[F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/FirstVisit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGaXJzdFZpc2l0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxIaXN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
+[F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/NowPlaying.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxOb3dQbGF5aW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Home/SnackBar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTbmFja0Jhci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [F:/GitRepos/StarliteStarbriteDriveIn/StarliteStarbrite.Web/Views/Shared/Error.cshtml]
